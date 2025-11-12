@@ -1,0 +1,79 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+pythonenv*/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.hypothesis/
+tests/
+test_*.py
+
+# Logs
+*.log
+logs/
+
+# Database
+*.db
+*.sqlite3
+*.sql
+
+# Secrets and sensitive files
+.env.local
+.env.*.local
+*.pem
+*.key
+*.crt
+private_key.*
+privateKey-*
+
+# Temporary files
+*.tmp
+*.bak
+.COMANDOS*
+*.pid
+.cache/
+
+# OS files
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Development files (not needed for production)
+.devcontainer/
+dev-requirements.txt
+pyproject.toml
+api_examples.http
+COMANDOS_UTILES.md
+README_API.md
+
+# Compiled files
+*.pyc
+
